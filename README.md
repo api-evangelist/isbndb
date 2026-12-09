@@ -72,9 +72,8 @@ ISBNdb is the world's largest book database REST API providing access to metadat
 
 Everything profiled for ISBNdb is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/isbndb/](https://apis.io/providers/isbndb/)** — or go straight to one of the APIs or properties below.
 
-### APIs (8)
+### APIs (10)
 
-- [ISBNdb Author API](https://apis.io/apis/isbndb/isbndb-author-api/) — Author endpoints
 - [ISBNdb Books API](https://apis.io/apis/isbndb/isbndb-books-api/) — Book endpoints
 - [ISBNdb Feed API](https://apis.io/apis/isbndb/isbndb-feed-api/) — Feed endpoints for incremental sync
 - [ISBNdb Key API](https://apis.io/apis/isbndb/isbndb-key-api/) — API key management
@@ -82,6 +81,9 @@ Everything profiled for ISBNdb is published on APIs.io rather than in this repos
 - [ISBNdb Search API](https://apis.io/apis/isbndb/isbndb-search-api/) — Legacy search endpoints (deprecated)
 - [ISBNdb Stats API](https://apis.io/apis/isbndb/isbndb-stats-api/) — Database statistics
 - [ISBNdb Subject API](https://apis.io/apis/isbndb/isbndb-subject-api/) — Subject endpoints
+- [ISBNdb Account API](https://apis.io/apis/isbndb/isbndb-account-api/) — The plan behind your API key and how much of today's quota it has spent.
+- [ISBNdb Author API](https://apis.io/apis/isbndb/isbndb-author-api/) — Author endpoints
+- [ISBNdb Thema API](https://apis.io/apis/isbndb/isbndb-thema-api/) — Thema, the international book subject scheme maintained by EDItEUR. Every code has a type: `subject` codes say what a book is about, and qualifier codes…
 
 ### Published properties
 
@@ -91,13 +93,27 @@ Each property below is a page on APIs.io carrying the machine-readable artifact 
 
 Which operations an agent can call, which act, and which need a human in the loop.
 
-- [Isbndb Agentic Access](https://apis.io/agentic-access/isbndb/isbndb-agentic-access/)
+- [ISBNdb Agentic Access](https://apis.io/agentic-access/isbndb/isbndb-agentic-access/)
 
-#### JSON Schema (1)
+#### JSON Schema (15)
 
 The data models the API reads and writes.
 
 - [Book](https://apis.io/schemas/isbndb/book/)
+- [AuthorDetailsResponse](https://apis.io/schemas/isbndb/isbndb-author-details-response/)
+- [BaseStatsResponse](https://apis.io/schemas/isbndb/isbndb-base-stats-response/)
+- [DetailsResponse](https://apis.io/schemas/isbndb/isbndb-details-response/)
+- [GetBookResponse](https://apis.io/schemas/isbndb/isbndb-get-book-response/)
+- [GetBooksMultipleRequest](https://apis.io/schemas/isbndb/isbndb-get-books-multiple-request/)
+- [GetBooksMultipleResponse](https://apis.io/schemas/isbndb/isbndb-get-books-multiple-response/)
+- [KeyResponse](https://apis.io/schemas/isbndb/isbndb-key-response/)
+- [SearchBaseResponse](https://apis.io/schemas/isbndb/isbndb-search-base-response/)
+- [SearchBookResponse](https://apis.io/schemas/isbndb/isbndb-search-book-response/)
+- [SearchPublishersResponse](https://apis.io/schemas/isbndb/isbndb-search-publishers-response/)
+- [SearchSubjectResponse](https://apis.io/schemas/isbndb/isbndb-search-subject-response/)
+- [SubjectDetailsResponse](https://apis.io/schemas/isbndb/isbndb-subject-details-response/)
+- [ThemaDetailsResponse](https://apis.io/schemas/isbndb/isbndb-thema-details-response/)
+- [UpdatedBooksResponse](https://apis.io/schemas/isbndb/isbndb-updated-books-response/)
 
 #### JSON-LD (1)
 
@@ -127,36 +143,37 @@ Postman and Open Collection request collections.
 - [ISBNdb API v2 Stats API](https://apis.io/collections/isbndb/open-isbndb-stats-api/)
 - [ISBNdb API v2 Subject API](https://apis.io/collections/isbndb/open-isbndb-subject-api/)
 
-#### Governance rules (1)
+#### Governance rules (2)
 
 Spectral rulesets for the provider's contracts.
 
 - [ISBNdb — jsonschema rules](https://apis.io/rules/isbndb/isbndb-jsonschema-spectral-rules/)
+- [ISBNdb API Rules](https://apis.io/rules/isbndb/isbndb-rules/)
 
 #### Security (2)
 
 Authentication, trust centre, and vulnerability disclosure.
 
-- [Isbndb Authentication](https://apis.io/security/isbndb/isbndb-authentication/)
-- [Isbndb Domain Security](https://apis.io/security/isbndb/isbndb-domain-security/)
+- [ISBNdb Authentication](https://apis.io/security/isbndb/isbndb-authentication/)
+- [ISBNdb Domain Security](https://apis.io/security/isbndb/isbndb-domain-security/)
 
 #### Plans and pricing (1)
 
 Published plans, tiers and prices.
 
-- [Isbndb Plans Pricing](https://apis.io/plans/isbndb/isbndb-plans-pricing/)
+- [ISBNdb Plans Pricing](https://apis.io/plans/isbndb/isbndb-plans-pricing/)
 
 #### Rate limits (1)
 
 Published request limits.
 
-- [Isbndb Rate Limits](https://apis.io/rate-limits/isbndb/isbndb-rate-limits/)
+- [ISBNdb Rate Limits](https://apis.io/rate-limits/isbndb/isbndb-rate-limits/)
 
 #### FinOps (1)
 
 What the API costs to run, by operation.
 
-- [Isbndb Finops](https://apis.io/finops/isbndb/isbndb-finops/)
+- [ISBNdb Finops](https://apis.io/finops/isbndb/isbndb-finops/)
 
 ## Where to find this API
 
@@ -169,18 +186,18 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 30.2** — thin · rubric 0.24.0 · scored 2026-10-17
+**Kin Score 29.7** — thin · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
 | Discoverability | 66.1 |
-| Contract quality | 51.9 |
+| Contract quality | 56.5 |
 | Contract governance | 9.8 |
-| Operational transparency | 7.9 |
+| Operational transparency | 7.1 |
 | Developer ergonomics | 28.6 |
-| Access clarity | 18.4 |
+| Access clarity | 14.9 |
 
-**Agent readiness 17.9** — agent-aware
+**Agent readiness 20.9** — agent-aware
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -196,15 +213,22 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Event Surface Described | — |
 | Agent Skills | — |
 | Well Known Catalog | — |
-| Consent Identity | — |
+| Consent Identity | signal |
 | Agent Card | — |
 | Dry Run Mode | — |
 | Delegated Identity | — |
 | Protected Resource Metadata | — |
 | Dynamic Client Registration | — |
 | Agentic Commerce | — |
+| Pagination Ratio | paginated |
+| Operation Distinctiveness | — |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
-**Regulatory alignment 16.7** — Education & Research
+**Regulatory alignment 10.8** — Education & Research
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/isbndb/](https://apis.io/providers/isbndb/).
 
