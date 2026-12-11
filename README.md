@@ -64,7 +64,7 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-ISBNdb is the world's largest book database REST API providing access to metadata for over 110 million books and publications. Search by ISBN (ISBN-10 or ISBN-13), title, author, publisher, or subject to retrieve up to 19 data points per book including cover images, publication dates, descriptions, and real-time pricing. The API supports bulk lookups of up to 1,000 ISBNs per request on eligible plans.
+ISBNdb is the world’s largest book database and API, offering comprehensive metadata for over 110 million unique ISBNs. Developers can query by ISBN‑10, ISBN‑13, title, author, publisher, or subject to obtain up to 19 data points per title, including cover images, publication dates, summaries, and real‑time pricing information. The service also provides bulk lookup capabilities for up to 1,000 ISBNs in a single request, making it suitable for large‑scale applications and data enrichment workflows.
 
 **Areas:** Books · ISBN · Publishing · Metadata · Library · Bibliography
 
@@ -72,11 +72,10 @@ ISBNdb is the world's largest book database REST API providing access to metadat
 
 Everything profiled for ISBNdb is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/isbndb/](https://apis.io/providers/isbndb/)** — or go straight to one of the APIs or properties below.
 
-### APIs (10)
+### APIs (9)
 
 - [ISBNdb Books API](https://apis.io/apis/isbndb/isbndb-books-api/) — Book endpoints
 - [ISBNdb Feed API](https://apis.io/apis/isbndb/isbndb-feed-api/) — Feed endpoints for incremental sync
-- [ISBNdb Key API](https://apis.io/apis/isbndb/isbndb-key-api/) — API key management
 - [ISBNdb Publisher API](https://apis.io/apis/isbndb/isbndb-publisher-api/) — Publisher endpoints
 - [ISBNdb Search API](https://apis.io/apis/isbndb/isbndb-search-api/) — Legacy search endpoints (deprecated)
 - [ISBNdb Stats API](https://apis.io/apis/isbndb/isbndb-stats-api/) — Database statistics
